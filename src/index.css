@@ -14,7 +14,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  background-color: #4e81f1;
+  background-color: linear-gradient(90deg, #829acf, #3568d4);
   color: white;
 }
 
@@ -70,7 +70,6 @@ body {
   gap: 5px;
 }
 
-/* Login Page */
 
 .login-page {
   min-height: 100vh;
@@ -81,7 +80,6 @@ body {
   padding: 20px;
 }
 
-/* Login Card */
 
 .login-card {
   background-color: white;
@@ -92,7 +90,6 @@ body {
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
-/* Logo and Subtitle */
 
 .login-card h1 {
   text-align: center;
@@ -108,7 +105,6 @@ body {
   margin-bottom: 30px;
 }
 
-/* Input Fields */
 
 .login-input-group {
   display: flex;
@@ -130,13 +126,11 @@ body {
   outline: none;
 }
 
-/* Input Focus */
 
 .login-input-group input:focus {
   border-color: #4e81f1;
 }
 
-/* Error Message */
 
 .login-error {
   color: red;
@@ -144,7 +138,6 @@ body {
   margin-bottom: 15px;
 }
 
-/* Login Button */
 
 .login-card button {
   width: 100%;

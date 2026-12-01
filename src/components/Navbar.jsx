@@ -13,11 +13,6 @@ function Navbar() {
         { name: 'Database', path: '/database' }
     ]
 
-    function openSubject(subject) {
-        navigate(`/subjects/${encodeURIComponent(subject)}`)
-        setShowDropdown(false)
-    }
-
     function logout() {
         localStorage.removeItem('isLoggedIn')
         navigate('/login')
@@ -28,9 +23,6 @@ function Navbar() {
             <h2 onClick={() => navigate('/dashboard')}>Quizly</h2>
 
             <div className="nav-links">
-                <button onClick={() => navigate('/dashboard')}>
-                    Dashboard
-                </button>
 
                 <div className="dropdown">
                     <button onClick={() => setShowDropdown(!showDropdown)}>

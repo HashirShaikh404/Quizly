@@ -1,10 +1,8 @@
 
-import { useNavigate } from 'react-router-dom'
 import quizzes from '../data/quizzes'
 import Navbar from '../components/Navbar'
 
 function Dashboard() {
-    const navigate = useNavigate()
 
     const completedQuizzes = JSON.parse(
         localStorage.getItem('completedQuizzes')
